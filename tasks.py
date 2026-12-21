@@ -1,8 +1,8 @@
 def count_completed(task_list):
-  return sum(1 for task in task_list if task["done"])
+  return sum(1 for task in task_list if task.get("done", False))
 
 def get_pending_tasks(task_list):
-  retunr [task["title"] for task_list if not task["done"]]
+  retun [task.get("title", "Untilted") for task_list if not  task.get("done", False)]
 
   if _name_ == "_main_":
     sample_tasks = [
